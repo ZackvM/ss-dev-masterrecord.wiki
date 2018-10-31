@@ -1,1 +1,1 @@
-* [Welcome to ScienceServer2018 Development](https://github.com/ZackvM/ss-dev-masterrecord/wiki)
+* [Home](https://github.com/ZackvM/ss-dev-masterrecord/wiki)
