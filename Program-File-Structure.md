@@ -1,2 +1,2 @@
-# Programmatic File Structure 
-## Zack's Simple PHP Framework (ZSPF)
+# Program Structure 
+### Zack's Simple PHP Framework (ZSPF)
