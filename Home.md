@@ -1,4 +1,4 @@
-# ScienceServer 2018
+# Welcome to ScienceServer2018 Development
 
 The Specimen Management Application for the CHTN (Eastern Division - see [CHTNEastern](https://www.chtneast.org)).  
 
